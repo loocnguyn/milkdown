@@ -1,5 +1,35 @@
 # @milkdown/kit
 
+## 7.27.1
+
+### Patch Changes
+
+- Updated dependencies [1f0bd7f]
+  - @milkdown/plugin-upload@7.27.1
+  - @milkdown/components@7.27.1
+  - @milkdown/core@7.27.1
+  - @milkdown/ctx@7.27.1
+  - @milkdown/exception@7.27.1
+  - @milkdown/plugin-agent@7.27.1
+  - @milkdown/plugin-block@7.27.1
+  - @milkdown/plugin-clipboard@7.27.1
+  - @milkdown/plugin-cursor@7.27.1
+  - @milkdown/plugin-diff@7.27.1
+  - @milkdown/plugin-frontmatter@7.27.1
+  - @milkdown/plugin-history@7.27.1
+  - @milkdown/plugin-indent@7.27.1
+  - @milkdown/plugin-listener@7.27.1
+  - @milkdown/plugin-mdx@7.27.1
+  - @milkdown/plugin-slash@7.27.1
+  - @milkdown/plugin-streaming@7.27.1
+  - @milkdown/plugin-tooltip@7.27.1
+  - @milkdown/plugin-trailing@7.27.1
+  - @milkdown/preset-commonmark@7.27.1
+  - @milkdown/preset-gfm@7.27.1
+  - @milkdown/prose@7.27.1
+  - @milkdown/transformer@7.27.1
+  - @milkdown/utils@7.27.1
+
 ## 7.27.0
 
 ### Minor Changes

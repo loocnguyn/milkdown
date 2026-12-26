@@ -1,5 +1,16 @@
 # @milkdown/plugin-upload
 
+## 7.27.1
+
+### Patch Changes
+
+- 1f0bd7f: Remove the upload placeholder when the uploader fails.
+- @milkdown/core@7.27.1
+  - @milkdown/ctx@7.27.1
+  - @milkdown/exception@7.27.1
+  - @milkdown/prose@7.27.1
+  - @milkdown/utils@7.27.1
+
 ## 7.27.0
 
 ### Minor Changes

@@ -1,5 +1,11 @@
 # @milkdown/ctx
 
+## 7.27.1
+
+### Patch Changes
+
+- @milkdown/exception@7.27.1
+
 ## 7.27.0
 
 ### Minor Changes
